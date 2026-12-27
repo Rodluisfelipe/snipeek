@@ -9,7 +9,7 @@
 
 **[Download for Windows](https://github.com/Rodluisfelipe/snipeek/releases/latest/download/snipeek.exe)** · [All versions](../../releases)
 
-<img src="assets/hero.png" alt="Snipeek in one picture: preview files with Space, take screenshots with Print Screen, cover personal data. 200+ file types, 1.2 MB, 23 languages, no account.">
+<img src="assets/hero.en.png" alt="Snipeek in one picture: preview files with Space, take screenshots with Print Screen, cover personal data. 200+ file types, 1.2 MB, 23 languages, no account.">
 </div>
 
 - **Press Print Screen**: select, draw, copy. It can find and cover personal data for you.
