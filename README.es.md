@@ -9,7 +9,7 @@
 
 **[Descargar para Windows](https://github.com/Rodluisfelipe/snipeek/releases/latest/download/snipeek.exe)** · [Todas las versiones](../../releases)
 
-<img src="assets/hero.png" alt="Vista previa de una foto, un modelo 3D, una hoja de cálculo y código">
+<img src="assets/hero.es.png" alt="Snipeek en una imagen: ver archivos con Espacio, capturar con Impr Pant y tapar datos personales. Más de 200 tipos de archivo, 1,2 MB, 23 idiomas, sin cuenta.">
 </div>
 
 - **Pulsa Impr Pant**: selecciona, dibuja y copia. También puede buscar y tapar datos personales por ti.
