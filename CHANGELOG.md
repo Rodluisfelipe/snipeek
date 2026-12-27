@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (not released yet)
+## 0.1.0 (2026-12-26)
 
 - Screenshots with drawing tools, text recognition, pinning and automatic covering of personal data.
 - The clipboard always holds the latest version of the screenshot, also when you leave while typing.
