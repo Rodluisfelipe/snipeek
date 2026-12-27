@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 (2026-12-26)
+
+- Runs on a clean Windows, without the Visual C++ runtime installed.
+
 ## 0.1.0 (2026-12-26)
 
 - Screenshots with drawing tools, text recognition, pinning and automatic covering of personal data.

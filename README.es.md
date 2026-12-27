@@ -6,6 +6,10 @@
 **Capturas de pantalla y vista previa con la barra espaciadora para Windows, en un solo programa pequeño y nativo.**
 
 [English](README.md)
+
+**[Descargar para Windows](https://github.com/Rodluisfelipe/snipeek/releases/latest/download/snipeek.exe)** · [Todas las versiones](../../releases)
+
+<img src="assets/hero.png" alt="Vista previa de una foto, un modelo 3D, una hoja de cálculo y código">
 </div>
 
 - **Pulsa Impr Pant**: selecciona, dibuja y copia. También puede buscar y tapar datos personales por ti.
@@ -16,9 +20,11 @@
 
 Snipeek trabaja con procesos cortos. La parte que queda junto al reloj solo espera teclas. Al cerrar una vista previa o una captura, ese proceso termina y Windows recupera toda la memoria.
 
-Medido en un portátil con Windows 11: las vistas previas aparecieron en 0,1 a 0,3 segundos y usaron de 10 a 25 MB mientras estaban abiertas.
+Medido en un portátil con Windows 11: las vistas previas aparecieron en 0,1 a 0,3 segundos y usaron de 10 a 25 MB con documentos, código y modelos 3D. Las fotos grandes y los PDF llegaron a 82 MB.
 
 ## Capturas
+
+<img src="assets/snip.png" alt="Una captura con flecha, recuadro y datos personales tapados">
 
 | Tecla | Qué hace |
 |---|---|
@@ -36,15 +42,11 @@ También puedes copiar el texto de una imagen. Lo lee Windows en tu computador, 
 
 ### Tapar datos personales
 
-<img src="assets/redact.png" width="640" alt="Un pedido con el correo, el teléfono, la cuenta y la dirección tapados con bloques sólidos">
-
 Snipeek busca correos, teléfonos, cédulas, tarjetas, cuentas bancarias, direcciones IP, direcciones de calles, contraseñas después de una etiqueta y llaves de API. Encima pinta un bloque sólido, así que no hay desenfoque que revertir.
 
 **Puede pasar algo por alto. Los nombres nunca se detectan.** Mira la imagen antes de compartirla.
 
 ## Vista previa
-
-![](assets/preview.png)
 
 Selecciona un archivo en el Explorador y pulsa `Espacio`. Púlsalo otra vez, o `Esc`, para cerrar. Las flechas pasan al archivo siguiente.
 

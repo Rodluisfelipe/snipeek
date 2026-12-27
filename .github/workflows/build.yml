@@ -14,6 +14,8 @@ jobs:
       - run: cargo fmt --check
       - run: cargo test --profile fast
       - run: cargo build --release
+      - name: Needs nothing that Windows does not include
+        run: if (Select-String -Path target/release/snipeek.exe -Pattern 'vcruntime140' -Quiet) { exit 1 }
       - run: Get-FileHash target/release/snipeek.exe -Algorithm SHA256 | Format-List
       - uses: actions/upload-artifact@v4
         with:

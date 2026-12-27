@@ -6,6 +6,10 @@
 **Screenshots and spacebar file preview for Windows, in one small native program.**
 
 [Español](README.es.md)
+
+**[Download for Windows](https://github.com/Rodluisfelipe/snipeek/releases/latest/download/snipeek.exe)** · [All versions](../../releases)
+
+<img src="assets/hero.png" alt="Previews of a photo, a 3D model, a spreadsheet and source code">
 </div>
 
 - **Press Print Screen**: select, draw, copy. It can find and cover personal data for you.
@@ -16,9 +20,11 @@
 
 Snipeek does its work in short lived processes. The part that stays in the tray only waits for keys. When you close a preview or a screenshot, that process ends and Windows gets all its memory back.
 
-Measured on one Windows 11 laptop: previews appeared in 0.1 to 0.3 seconds and used 10 to 25 MB while open.
+Measured on one Windows 11 laptop: previews appeared in 0.1 to 0.3 seconds and used 10 to 25 MB for documents, code and 3D models. Big photos and PDF files used up to 82 MB.
 
 ## Screenshots
+
+<img src="assets/snip.png" alt="A screenshot with an arrow, a box and personal data covered">
 
 | Key | What it does |
 |---|---|
@@ -36,15 +42,11 @@ You can also copy the text of a picture. Windows reads it on your computer, in t
 
 ### Covering personal data
 
-<img src="assets/redact.png" width="640" alt="An order where the e-mail, phone, bank account and address are covered with solid blocks">
-
 Snipeek looks for e-mail addresses, phone and ID numbers, cards, bank accounts, IP addresses, street addresses, passwords after a label, and API keys. It paints a solid block over them, so there is no blur to undo.
 
 **It can miss things. Names are never detected.** Look at the picture before you share it.
 
 ## File preview
-
-![](assets/preview.png)
 
 Select a file in File Explorer and press `Space`. Press it again, or `Esc`, to close. The arrow keys move to the next file.
 
