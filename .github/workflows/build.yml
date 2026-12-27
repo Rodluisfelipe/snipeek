@@ -1,0 +1,35 @@
+name: build
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cargo fmt --check
+      - run: cargo test --profile fast
+      - run: cargo build --release
+      - run: Get-FileHash target/release/snipeek.exe -Algorithm SHA256 | Format-List
+      - uses: actions/upload-artifact@v4
+        with:
+          name: snipeek
+          path: target/release/snipeek.exe
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: windows
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: snipeek
+      - run: sha256sum snipeek.exe > snipeek.exe.sha256
+      - run: gh release create "$GITHUB_REF_NAME" snipeek.exe snipeek.exe.sha256 --draft --generate-notes --repo "$GITHUB_REPOSITORY"
+        env:
+          GH_TOKEN: ${{ github.token }}

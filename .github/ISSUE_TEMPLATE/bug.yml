@@ -1,0 +1,25 @@
+name: Something does not work
+description: A wrong preview, a crash or a screenshot problem
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: file
+    attributes:
+      label: File type, if it was a preview
+      placeholder: .psd
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version, and how many monitors
+      placeholder: Windows 10 22H2, two monitors
+    validations:
+      required: true
+  - type: markdown
+    attributes:
+      value: Please remove personal data from any file or picture you attach.

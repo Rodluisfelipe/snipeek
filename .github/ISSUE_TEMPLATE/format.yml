@@ -1,0 +1,15 @@
+name: Add a file format
+description: Ask for a file type that Snipeek does not show
+labels: [format]
+body:
+  - type: input
+    id: ext
+    attributes:
+      label: Extension
+      placeholder: .xyz
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Which program makes it, and is the format documented?
